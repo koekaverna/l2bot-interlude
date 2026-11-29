@@ -32,9 +32,9 @@ The first goal is your own minimal client without graphics that logs in, enters 
 
 ### Links
 
-- L2J Mobius sources — gitlab.com/MobiusDevelopment/L2J_Mobius. You need the folder for the Interlude chronicle (L2J_Mobius_CT_0_Interlude). This is the main and only reference for the protocol and mechanics.
-- The Mobius forum — l2jmobius.org/forum. Releases and installation instructions are posted there.
-- The server geodata for participants — download from Proton Drive. It is the height and passability map of the world. Files are named XX_YY.l2j, format L2J. How to read it is described in the movement section below; the reference reading code is in the geoengine package of the Mobius sources.
+- L2J Mobius sources — [gitlab.com/MobiusDevelopment/L2J_Mobius](https://gitlab.com/MobiusDevelopment/L2J_Mobius). You need the folder for the Interlude chronicle (`L2J_Mobius_CT_0_Interlude`). This is the main and only reference for the protocol and mechanics.
+- The Mobius forum — [l2jmobius.org/forum](https://l2jmobius.org/forum/). Releases and installation instructions are posted there.
+- The server geodata for participants — [download from Proton Drive](https://drive.proton.me/urls/4CK07BNE1W#WIfSKGbTxgwN). It is the height and passability map of the world. Files are named XX_YY.l2j, format L2J. How to read it is described in the movement section below; the reference reading code is in the geoengine package of the Mobius sources.
 
 ### The specification is the Mobius sources
 
