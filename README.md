@@ -35,3 +35,7 @@ client.events.on(E.Died, lambda ev: ...)
 
 The protocol layer is separate from behaviour: write your logic on top of `Body` and events.
 The protocol is Interlude (same revision as in `l2/protocol/game/packets.py`); a move to High Five changes only that layer.
+
+## Guide
+
+[docs/GUIDE.md](docs/GUIDE.md) is a step-by-step guide to the protocol, the world model and bot design for the arena server.
