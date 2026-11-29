@@ -1,0 +1,15 @@
+[project]
+name = "l2bot-interlude"
+version = "0.1.0"
+description = "Headless client for Lineage 2 Interlude (L2J Mobius): protocol, encryption, world model, events, actions"
+requires-python = ">=3.12"
+dependencies = ["cryptography>=43"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["l2*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
